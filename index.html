@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TGF Arte e Gravações — Placas Artesanais em Relevo 3D e Resina</title>
+  <meta
+    name="description"
+    content="Placas comemorativas, brasões militares em alto relevo e quadros com fotos em 3D, madeira nobre, elementos reais e acabamento em resina brilhante. Sob encomenda para todo o Brasil."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#topo">
+        <span class="brand-logo-wrap">
+          <img src="./assets/images/logo-tgf.jpg" alt="Escudo TGF Arte e Gravações" width="44" height="44">
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">TGF Arte e Gravações</span>
+          <span class="brand-tagline">Transformando histórias em arte</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegação principal">
+        <a href="#linhas">Linhas de trabalho</a>
+        <a href="#galeria">Peças em vídeo</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#orcamento">Orçamento</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-primary btn-sm header-cta" href="#orcamento">Pedir orçamento</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="#linhas">Linhas de trabalho</a></li>
+          <li><a href="#galeria">Peças em vídeo</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#orcamento">Montar orçamento</a></li>
+          <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="hero-section" id="topo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Histórias e conquistas esculpidas em relevo 3D</h1>
+          <p class="hero-description">
+            Produção artesanal de brasões militares, escudos institucionais e placas comemorativas com foto recortada,
+            elementos reais e acabamento vitrificado em resina.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#orcamento">Montar meu orçamento</a>
+            <a class="btn-outline-light" href="#galeria">Ver peças em vídeo</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt class="hero-fact-label">Produção</dt>
+              <dd class="hero-fact-value">100% sob encomenda</dd>
+            </div>
+            <div class="hero-fact">
+              <dt class="hero-fact-label">Acabamento</dt>
+              <dd class="hero-fact-value">Relevo 3D e resina brilhante</dd>
+            </div>
+            <div class="hero-fact">
+              <dt class="hero-fact-label">Entrega</dt>
+              <dd class="hero-fact-value">Envio para todo o Brasil</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-video-frame">
+            <video
+              id="hero-video"
+              src="./assets/videos/brasao-sar-3d.mp4"
+              poster="./assets/images/poster-brasao-sar.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+            ></video>
+            <button type="button" class="hero-video-toggle" id="hero-video-toggle">Pausar</button>
+          </div>
+
+          <div class="hero-switcher" role="group" aria-label="Alternar vídeo de demonstração">
+            <button type="button" class="switcher-btn" data-hero-video="brasao" aria-pressed="true">
+              Brasão SAR 3D
+            </button>
+            <button type="button" class="switcher-btn" data-hero-video="memorias" aria-pressed="false">
+              Expedição 3D
+            </button>
+          </div>
+
+          <p class="hero-video-caption" id="hero-video-caption">
+            Brasão SAR 3D com pintura metálica envelhecida, resina, capa personalizada e tag em madeira.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lines-section section-pad" id="linhas">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Duas linhas feitas para eternizar momentos</h2>
+          <p class="section-lead">
+            Cada placa é modelada artesanalmente a partir do seu brasão ou fotografia, combinando madeira, textura tátil e
+            proteção em resina de alto brilho.
+          </p>
+        </div>
+
+        <div class="lines-stack">
+          <article class="line-showcase">
+            <div class="line-media">
+              <button
+                type="button"
+                class="line-poster-btn"
+                data-open-lightbox="video-brasao-sar"
+                aria-label="Assistir vídeo completo do Brasão SAR em alto relevo"
+              >
+                <img src="./assets/images/poster-brasao-sar.jpg" alt="Brasão SAR em alto relevo 3D com tag de madeira">
+                <span class="media-badge">Abrir vídeo da peça</span>
+              </button>
+
+              <div class="line-thumbs">
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-open-lightbox="foto-relevo-sar"
+                  aria-label="Ampliar detalhe do alto relevo e brilho da resina"
+                >
+                  <img src="./assets/images/detalhe-relevo-sar.jpg" alt="Detalhe lateral do relevo 3D e resina">
+                </button>
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-open-lightbox="foto-capa-sar"
+                  aria-label="Ampliar foto da capa protetora personalizada"
+                >
+                  <img src="./assets/images/detalhe-capa-sar.jpg" alt="Capa protetora laranja personalizada SAR">
+                </button>
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-open-lightbox="foto-tag-sar"
+                  aria-label="Ampliar detalhe da tag de madeira gravada"
+                >
+                  <img src="./assets/images/detalhe-tag-sar.jpg" alt="Tag gravada em madeira Aviação do Exército JOB SAR 34">
+                </button>
+              </div>
+            </div>
+
+            <div class="line-copy">
+              <h3>Brasões e Escudos em Alto Relevo</h3>
+              <p>
+                Peças esculpidas com fidelidade a emblemas oficiais, asas, âncoras, letreiros e lemas. Recebem pintura
+                metálica envelhecida ou esmaltada, selagem em resina e opção de kit completo com capa de tecido e tag de
+                madeira gravada.
+              </p>
+
+              <ul class="line-details-list">
+                <li>
+                  <span>Indicado para</span>
+                  <span>Forças Armadas, Aviação, Bombeiros, Polícia, Clubes e Empresas</span>
+                </li>
+                <li>
+                  <span>Acabamento</span>
+                  <span>Alto relevo esculpido, pátina metálica e resina protetora</span>
+                </li>
+                <li>
+                  <span>Kit opcional</span>
+                  <span>Capa em tecido personalizada e tag gravada em madeira</span>
+                </li>
+              </ul>
+
+              <div class="line-actions">
+                <button type="button" class="btn-primary" data-preset-line="brasao" data-preset-qty="unica">
+                  Orçar brasão 3D
+                </button>
+                <button type="button" class="btn-outline-light" data-open-lightbox="video-brasao-sar">
+                  Assistir demonstração
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="line-showcase line-showcase--reverse">
+            <div class="line-media">
+              <button
+                type="button"
+                class="line-poster-btn"
+                data-open-lightbox="video-memorias-patagonia"
+                aria-label="Assistir vídeo da placa Memórias de Expedição 3D"
+              >
+                <img src="./assets/images/poster-memorias-3d.jpg" alt="Placa artesanal em madeira com foto 3D e pedras reais">
+                <span class="media-badge">Abrir vídeo da peça</span>
+              </button>
+
+              <div class="line-thumbs line-thumbs--two">
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-open-lightbox="foto-pedras-3d"
+                  aria-label="Ampliar detalhe das pedras naturais e borda queimada"
+                >
+                  <img src="./assets/images/detalhe-pedras-3d.jpg" alt="Detalhe de pedras reais e borda queimada na placa">
+                </button>
+                <button
+                  type="button"
+                  class="thumb-btn"
+                  data-open-lightbox="video-memorias-patagonia"
+                  aria-label="Ver brilho da resina em movimento"
+                >
+                  <img src="./assets/images/poster-memorias-3d.jpg" alt="Placa Patagônia completa em luz natural">
+                </button>
+              </div>
+            </div>
+
+            <div class="line-copy">
+              <h3>Memórias e Conquistas 3D</h3>
+              <p>
+                Sua fotografia ganha profundidade real em madeira recortada com borda orgânica queimada. Pessoas e
+                cenários são destacados em camadas e combinados com elementos reais como pedras, areia ou folhagens sob
+                banho de resina cristalina.
+              </p>
+
+              <ul class="line-details-list">
+                <li>
+                  <span>Indicado para</span>
+                  <span>Expedições, trilhas, maratonas, viagens e presentes únicos</span>
+                </li>
+                <li>
+                  <span>Base</span>
+                  <span>Madeira recortada no contorno da cena com borda rústica</span>
+                </li>
+                <li>
+                  <span>Texturas reais</span>
+                  <span>Aplicação opcional de pedras e relevo tátil vitrificado</span>
+                </li>
+              </ul>
+
+              <div class="line-actions">
+                <button type="button" class="btn-primary" data-preset-line="memorias" data-preset-qty="unica">
+                  Orçar placa com foto 3D
+                </button>
+                <button type="button" class="btn-outline-light" data-open-lightbox="video-memorias-patagonia">
+                  Assistir demonstração
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="batch-strip">
+          <div class="batch-strip-copy">
+            <h3>Encomendas em lote para turmas, batalhões e empresas</h3>
+            <p>
+              Produzimos séries padronizadas de placas comemorativas, homenagens de formatura e brindes institucionais com
+              gravação individual de nome ou numeração.
+            </p>
+          </div>
+          <button type="button" class="btn-outline-light" data-preset-line="lote" data-preset-qty="grande_lote">
+            Orçar pedido em lote
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="galeria">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Peças vistas de perto e em movimento</h2>
+          <p class="section-lead">
+            Passe o cursor sobre os vídeos para ver o brilho da resina ou clique em qualquer quadro para abrir em tela
+            maior.
+          </p>
+        </div>
+
+        <div class="gallery-filters" role="group" aria-label="Filtrar galeria por linha">
+          <button type="button" class="filter-pill" data-gallery-filter="all" aria-pressed="true">Todas</button>
+          <button type="button" class="filter-pill" data-gallery-filter="brasoes" aria-pressed="false">Brasões 3D</button>
+          <button type="button" class="filter-pill" data-gallery-filter="memorias" aria-pressed="false">Memórias 3D</button>
+          <button type="button" class="filter-pill" data-gallery-filter="detalhes" aria-pressed="false">Capas e tags</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="process-section section-pad" id="processo">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Como funciona sua encomenda</h2>
+          <p class="section-lead">
+            Da imagem original até a entrega embalada, o atendimento é direto para acertar cada detalhe da sua peça.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="process-number">01</span>
+            <h3>Envio da foto ou brasão</h3>
+            <p>Você preenche o resumo abaixo e envia a imagem de referência pelo WhatsApp.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">02</span>
+            <h3>Medida e opcionais</h3>
+            <p>Definimos o porte da placa, formato das bordas e se haverá capa personalizada ou tag de madeira.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">03</span>
+            <h3>Escultura e resina</h3>
+            <p>A peça recebe recorte, alto relevo, pintura ou elementos naturais e cura completa da resina.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-number">04</span>
+            <h3>Envio protegido</h3>
+            <p>Embalagem reforçada para chegar intacta em qualquer região do Brasil.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote-section section-pad" id="orcamento">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Monte o pedido do seu orçamento</h2>
+          <p class="section-lead">
+            Selecione a linha e os acabamentos desejados. O resumo pronto é gerado ao lado para agilizar o orçamento
+            direto com o Thiago.
+          </p>
+        </div>
+
+        <div class="quote-workbench">
+          <form class="quote-form-panel" id="quote-form" novalidate>
+            <div class="option-group">
+              <span class="option-group-label">1. Qual linha você procura?</span>
+              <div class="choice-grid">
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="line"
+                  data-quote-value="brasao"
+                  aria-pressed="true"
+                >
+                  Brasão / Escudo 3D
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="line"
+                  data-quote-value="memorias"
+                  aria-pressed="false"
+                >
+                  Memória com Foto 3D
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="line"
+                  data-quote-value="lote"
+                  aria-pressed="false"
+                >
+                  Lote / Homenagem
+                </button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-group-label">2. Porte aproximado da placa</span>
+              <div class="choice-grid">
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="size"
+                  data-quote-value="compacta"
+                  aria-pressed="false"
+                >
+                  Compacta (~20 cm)
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="size"
+                  data-quote-value="classica"
+                  aria-pressed="true"
+                >
+                  Clássica (~30 cm)
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="size"
+                  data-quote-value="destaque"
+                  aria-pressed="false"
+                >
+                  Destaque (~40 cm+)
+                </button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-group-label">3. Quantidade</span>
+              <div class="choice-grid">
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="qty"
+                  data-quote-value="unica"
+                  aria-pressed="true"
+                >
+                  Peça única
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="qty"
+                  data-quote-value="pequeno_lote"
+                  aria-pressed="false"
+                >
+                  2 a 9 unidades
+                </button>
+                <button
+                  type="button"
+                  class="choice-pill"
+                  data-quote-group="qty"
+                  data-quote-value="grande_lote"
+                  aria-pressed="false"
+                >
+                  10+ unidades
+                </button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-group-label">4. Opcionais e acabamentos</span>
+              <div class="checkbox-grid">
+                <label class="checkbox-card">
+                  <input type="checkbox" name="extras" value="Capa de tecido personalizada">
+                  <span>Capa de tecido personalizada</span>
+                </label>
+                <label class="checkbox-card">
+                  <input type="checkbox" name="extras" value="Tag / chaveiro de madeira gravada">
+                  <span>Tag / chaveiro em madeira</span>
+                </label>
+                <label class="checkbox-card">
+                  <input type="checkbox" name="extras" value="Elementos naturais aplicados (pedras/areia)">
+                  <span>Elementos naturais em relevo</span>
+                </label>
+                <label class="checkbox-card">
+                  <input type="checkbox" name="extras" value="Embalagem especial para presente">
+                  <span>Embalagem para presente</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="field">
+                <label for="quote-name">Seu nome</label>
+                <input id="quote-name" type="text" placeholder="Ex.: Marcos Andrade" autocomplete="name" required>
+                <span class="field-error" id="quote-name-error" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="quote-city">Cidade / UF (para cálculo de frete)</label>
+                <input id="quote-city" type="text" placeholder="Ex.: Taubaté / SP">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="quote-notes">Detalhes da placa (lema, nome, unidade ou data desejada)</label>
+              <textarea
+                id="quote-notes"
+                rows="3"
+                placeholder="Ex.: Brasão do esquadrão com nome na tag de madeira, ou foto de viagem em trilha..."
+              ></textarea>
+            </div>
+          </form>
+
+          <aside class="quote-summary-panel" aria-label="Resumo do pedido de orçamento">
+            <h3>Resumo do pedido</h3>
+            <p class="summary-price-note" id="summary-price-note"></p>
+            <pre class="summary-preview-box" id="quote-summary-box"></pre>
+            <p class="summary-tip">
+              Depois de clicar no botão abaixo, basta anexar na mesma conversa a foto ou imagem do brasão.
+            </p>
+            <div class="summary-actions">
+              <button type="button" class="btn-primary btn-full" id="quote-whatsapp-btn">
+                Enviar orçamento no WhatsApp
+              </button>
+              <button type="button" class="btn-outline-light btn-full" id="quote-copy-btn">
+                Copiar resumo do pedido
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad" id="duvidas">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Dúvidas frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              Qual qualidade de foto ou imagem preciso enviar?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              Fotos nítidas enviadas como arquivo original (ou em boa resolução pelo WhatsApp como documento) e
+              brasões em PNG, PDF ou imagem limpa garantem melhor recorte e fidelidade nos detalhes em 3D.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Posso pedir um brasão ou foto com elementos específicos de uma expedição ou unidade?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              Sim. As peças aceitam combinação de texturas (como pedras naturais, relevos topográficos, lemas em placas
+              metálicas e tags gravadas em madeira) de acordo com o projeto aprovado.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Vocês atendem pedidos em quantidade para turmas e organizações?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              Sim. Turmas de formação, batalhões, clubes esportivos e empresas podem encomendar lotes com o mesmo brasão
+              e personalização individual por integrante.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como funcionam prazo, pagamento e envio?
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              O prazo varia conforme o porte da peça ou tamanho do lote, e o frete é cotado pelo seu CEP para todo o
+              Brasil. Tudo é alinhado antes da confirmação do pedido.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <span class="brand-logo-wrap">
+              <img src="./assets/images/logo-tgf.jpg" alt="Escudo TGF Arte e Gravações" width="44" height="44">
+            </span>
+            <span class="footer-title">TGF Arte e Gravações</span>
+          </div>
+          <p>
+            Transformando histórias em arte. Placas comemorativas, memórias em 3D e brasões esculpidos sob encomenda.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#linhas">Linhas de trabalho</a></li>
+            <li><a href="#galeria">Peças em vídeo</a></li>
+            <li><a href="#processo">Como funciona</a></li>
+            <li><a href="#orcamento">Pedir orçamento</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Contato e portfólio</h3>
+          <ul class="footer-links">
+            <li>Instagram: <a data-instagram-link href="https://www.instagram.com/thiagofonsecabr/" target="_blank" rel="noopener noreferrer">@thiagofonsecabr</a></li>
+            <li><a href="#orcamento">Montar orçamento guiado</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>TGF Arte e Gravações</span>
+        <span>Envio para todo o Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox de fotos e vídeos -->
+  <div class="lightbox-backdrop" id="lightbox-backdrop" hidden>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox-topbar">
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fechar visualização">✕</button>
+      </div>
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+      <div class="lightbox-footer">
+        <span id="lightbox-subtitle"></span>
+        <div class="lightbox-nav">
+          <button type="button" class="btn-outline-light btn-sm" id="lightbox-prev">Anterior</button>
+          <button type="button" class="btn-outline-light btn-sm" id="lightbox-next">Próxima</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-banner" id="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

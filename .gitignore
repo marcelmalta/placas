@@ -1,0 +1,8 @@
+# Vídeos brutos de referência (WhatsApp) ficam apenas locais
+modelos/
+
+# Arquivos temporários de sistema
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
